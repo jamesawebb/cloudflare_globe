@@ -1,5 +1,7 @@
 # Cloudflare DNS Globe
 
+![Cloudflare DNS Globe](cloudflare_globe.png)
+
 ## 1. Overview
 
 A React + Vite web app built on `react-globe.gl` to visualise Cloudflare HTTP request logs over time on a 3D globe.  It maps each log entry's `datetime` and `clientCountryName` fields onto animated arcs converging on your configured home city, alongside a real-time solar day/night terminator synced to the log timestamps.
